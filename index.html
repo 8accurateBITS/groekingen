@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Grökingen</title>
+<link rel="icon" href="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfxfxBk3L6b6fnOjf_MflH_1t4r_XFXsOcr8RTc3Q32DWmvPZQBf2RuD2jdGev4tyGDEt7OVYWHwod4djuvDuVyEPOiShBZC8uq8cd9rHtnP7IeSlBV_tUwuNO1wxfC0yFtGVCry-NCd-8ZJUCMOxP5LRB2BL73NI9E-DPo-hUGsPYvmc8aNRViFcs9AEvzk_q9rEXyPnAW6ff-o__bdBXT_g" />
+<link href="https://fonts.googleapis.com/css?family=Oswald:400,600,700|Open+Sans:400,600,700&display=swap" rel="stylesheet" />
+<style>
+  :root{--accent:#51EA97;--sidebar:#F7F7F7;--ink:#1F1F1F}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Open Sans',Arial,sans-serif;color:var(--ink);background:#fff}
+  aside{position:fixed;left:0;top:0;bottom:0;width:250px;background:var(--sidebar);padding:48px 24px 24px 48px;z-index:10}
+  aside .logo{width:36px;height:36px;border-radius:50%;display:block}
+  aside .site-name{font-family:'Oswald',sans-serif;font-size:28px;color:var(--accent);margin:10px 0 28px}
+  aside nav a{display:block;color:var(--ink);text-decoration:none;font-size:15px;line-height:45px;width:fit-content;padding:0 6px}
+  aside nav a.active{background:var(--ink);color:#fff;font-weight:700;line-height:1.6}
+  main{margin-left:250px}
+  .hero{min-height:100vh;position:relative;display:flex;flex-direction:column;justify-content:center;
+    background:
+      radial-gradient(circle at 18% 30%, rgba(64,196,255,.55) 0 90px, transparent 130px),
+      radial-gradient(circle at 72% 22%, rgba(0,229,200,.45) 0 70px, transparent 110px),
+      radial-gradient(circle at 85% 65%, rgba(255,105,180,.35) 0 80px, transparent 120px),
+      radial-gradient(circle at 40% 78%, rgba(80,120,255,.5) 0 100px, transparent 150px),
+      radial-gradient(circle at 58% 45%, rgba(0,180,255,.35) 0 55px, transparent 90px),
+      linear-gradient(160deg,#02102b,#010D23 60%,#00081a)}
+  .wrap{width:min(1148px,calc(100% - 96px));margin:0 auto}
+  .hero h1{font-family:'Oswald',sans-serif;font-weight:600;color:#fff;font-size:72px;text-transform:uppercase;letter-spacing:.5px}
+  .bar{height:9px;background:var(--accent);margin-top:18px}
+  .scroll-down{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);background:transparent;border:0;color:#cfd6e4;font-size:30px;cursor:pointer}
+  .content{padding:56px 0 160px;font-size:17px;line-height:1.55}
+  .btn{display:block;text-align:center;background:var(--accent);border:1px solid #000;border-radius:4px;color:#000;text-decoration:none;font-size:16px;padding:8px 12px;margin-top:30px}
+  .btn.last{margin-top:60px}
+  .feedback{text-align:center;font-size:24px;margin-top:70px}
+  .feedback a{color:var(--ink)}
+  .hidden-note{color:#fff;font-size:14px;margin-top:80px}
+  .topbar{display:none}
+  @media (max-width:768px){
+    aside{display:none}
+    main{margin-left:0}
+    .topbar{display:flex;align-items:center;gap:14px;position:absolute;top:0;left:0;right:0;padding:16px 20px;z-index:5;color:#fff}
+    .topbar .site-name{font-family:'Oswald',sans-serif;font-size:24px}
+    .topbar img{width:32px;height:32px;border-radius:50%}
+    .wrap{width:calc(100% - 48px)}
+    .hero h1{font-size:64px}
+  }
+</style>
+</head>
+<body>
+<aside>
+  <a href="index.html"><img class="logo" alt="Grökingen Logo" src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfxfxBk3L6b6fnOjf_MflH_1t4r_XFXsOcr8RTc3Q32DWmvPZQBf2RuD2jdGev4tyGDEt7OVYWHwod4djuvDuVyEPOiShBZC8uq8cd9rHtnP7IeSlBV_tUwuNO1wxfC0yFtGVCry-NCd-8ZJUCMOxP5LRB2BL73NI9E-DPo-hUGsPYvmc8aNRViFcs9AEvzk_q9rEXyPnAW6ff-o__bdBXT_g" /></a>
+  <div class="site-name">Grökingen</div>
+  <nav>
+    <a class="active" href="index.html">Startseite</a>
+    <a href="https://verkehr.xn--grkingen-o4a.com/">Verkehrsministerium</a>
+    <a href="blog.html">Blog</a>
+    <a href="fotogalerie.html">Fotogalerie</a>
+    <a href="justizministerium.html">Justizministerium</a>
+    <a href="server-emergency-hamburg.html">Server (Emergency Hamburg)</a>
+    <a href="server-minecraft.html">Server (Minecraft)</a>
+    <a href="credits.html">Credits</a>
+  </nav>
+</aside>
+<main>
+  <section class="hero">
+    <div class="topbar"><span>☰</span><img alt="" src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfxfxBk3L6b6fnOjf_MflH_1t4r_XFXsOcr8RTc3Q32DWmvPZQBf2RuD2jdGev4tyGDEt7OVYWHwod4djuvDuVyEPOiShBZC8uq8cd9rHtnP7IeSlBV_tUwuNO1wxfC0yFtGVCry-NCd-8ZJUCMOxP5LRB2BL73NI9E-DPo-hUGsPYvmc8aNRViFcs9AEvzk_q9rEXyPnAW6ff-o__bdBXT_g" /><span class="site-name">Grökingen</span></div>
+    <div class="wrap">
+      <h1>Willkommen in Grökingen</h1>
+      <div class="bar"></div>
+    </div>
+    <button class="scroll-down" aria-label="Nach unten scrollen" onclick="document.querySelector('.content').scrollIntoView({behavior:'smooth'})">⌄</button>
+  </section>
+  <section class="content">
+    <div class="wrap">
+      <p>Herzlich Willkommen nochmal auf der offiziellen Website zum fiktiven Staat Grökingen. Wenn du offizieller Grökinger werden willst, klick auf den Button:</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc-W4lTwNVXJ-SWnQUc0va3Yhd1m654dZh6vLQNMu1EZlO1Ow/viewform">Grökinger werden</a>
+      <a class="btn" href="blog.html">Blog</a>
+      <a class="btn" href="kostenlose-subdomain.html">Sichere dir noch heute eine kostenlose Subdomain</a>
+      <a class="btn last" href="server-emergency-hamburg.html">Alles wichtige zum Emergency Hamburg Server</a>
+      <p class="feedback">Gib uns gerne <a href="https://docs.google.com/forms/d/e/1FAIpQLSfugJaZT3IXBx5PlJB6o8GxxqXrnF4_Z9cCRXK76aUUhk-DHQ/viewform">hier</a> Feedback!</p>
+      <p class="hidden-note">Grökingen wird vorgeworfen, mit seinen 88 Millionen Mitgliedern, den Glauben an das nicht existierende Bielefeld in der Bevölkerung zu verbreiten</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
